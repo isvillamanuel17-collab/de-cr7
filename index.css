@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #8B0000; /* Fondo rojo vino */
+    color: #fff;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #000;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.shirt-card {
+    background-color: #fff;
+    color: #000;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.shirt-card:hover {
+    transform: scale(1.05);
+}
+
+.shirt-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.shirt-card h2 {
+    font-size: 1.5em;
+    margin: 10px 0;
+}
+
+.shirt-card p {
+    font-size: 1em;
+    margin: 10px;
+}
+
+.shirt-card button {
+    background-color: #000;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.shirt-card button:hover {
+    background-color: #444;
+}
+
+footer {
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+footer .about {
+    margin-bottom: 20px;
+}
+
+footer h2 {
+    font-size: 1.8em;
+    margin: 10px 0;
+}
+
+footer p {
+    font-size: 1em;
+    margin: 5px 0;
+}
